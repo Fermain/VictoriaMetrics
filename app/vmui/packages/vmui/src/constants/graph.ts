@@ -6,6 +6,7 @@ export const DEFAULT_MAX_SERIES = {
   table: 100,
   chart: 20,
   code: 1000,
+  tableExpanded: 100,
 };
 
 export const LEGEND_COLLAPSE_SERIES_LIMIT = 100;

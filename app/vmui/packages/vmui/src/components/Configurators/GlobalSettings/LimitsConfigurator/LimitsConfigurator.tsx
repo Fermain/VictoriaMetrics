@@ -20,7 +20,7 @@ interface ServerConfiguratorProps {
 const fields: {label: string, type: DisplayType}[] = [
   { label: "Graph", type: DisplayType.chart },
   { label: "JSON", type: DisplayType.code },
-  { label: "Table", type: DisplayType.table }
+  { label: "Table", type: DisplayType.tableExpanded },
 ];
 
 const LimitsConfigurator = forwardRef<ChildComponentHandle, ServerConfiguratorProps>(({ onClose }, ref) => {
@@ -36,7 +36,8 @@ const LimitsConfigurator = forwardRef<ChildComponentHandle, ServerConfiguratorPr
   const [error, setError] = useState({
     table: "",
     chart: "",
-    code: ""
+    code: "",
+    tableExpanded: "",
   });
 
   const handleReset = () => {

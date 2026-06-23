@@ -11,6 +11,7 @@ export enum DisplayType {
   table = "table",
   chart = "chart",
   code = "code",
+  tableExpanded = "tableExpanded",
 }
 
 export interface TimeParams {
@@ -116,6 +117,7 @@ export interface SeriesLimits {
   table: number;
   chart: number;
   code: number;
+  tableExpanded: number;
 }
 
 export interface Timezone {
