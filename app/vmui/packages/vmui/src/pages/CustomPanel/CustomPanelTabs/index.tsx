@@ -2,6 +2,7 @@ import { FC, RefObject } from "react";
 import GraphTab from "./GraphTab";
 import JsonView from "../../../components/Views/JsonView/JsonView";
 import TableTab from "./TableTab";
+import TableExpandedTab from "./TableExpandedTab";
 import { InstantMetricResult, MetricResult } from "../../../api/types";
 import { DisplayType } from "../../../types";
 
@@ -26,6 +27,13 @@ const CustomPanelTabs: FC<Props> = ({
 
   if (displayType === DisplayType.table && liveData) {
     return <TableTab
+      liveData={liveData}
+      controlsRef={controlsRef}
+    />;
+  }
+
+  if (displayType === DisplayType.tableExpanded && liveData) {
+    return <TableExpandedTab
       liveData={liveData}
       controlsRef={controlsRef}
     />;

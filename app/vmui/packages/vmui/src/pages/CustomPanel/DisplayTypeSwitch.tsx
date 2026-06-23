@@ -15,7 +15,7 @@ type DisplayTab = {
 export const displayTypeTabs: DisplayTab[] = [
   { value: DisplayType.chart, icon: <ChartIcon/>, label: "Graph", prometheusCode: 0 },
   { value: DisplayType.code, icon: <CodeIcon/>, label: "JSON", prometheusCode: 3 },
-  { value: DisplayType.table, icon: <TableIcon/>, label: "Table", prometheusCode: 1 }
+  { value: DisplayType.tableExpanded, icon: <TableIcon/>, label: "Table", prometheusCode: 1 },
 ];
 
 interface Props {
